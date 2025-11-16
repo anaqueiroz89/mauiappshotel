@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.PaginaSobre"
+             Title="Sobre o Hotel"
+             BackgroundColor="Black">
+   
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="18">
+
+            <Label Text="Hotel Royal"
+                   FontSize="26"
+                   FontAttributes="Bold"
+                   TextColor="#D4AF37" 
+                HorizontalOptions="Center" />
+
+
+                <Label Text="O Hotel oferece conforto, elegância e hospitalidade. Localizado em uma das regiões mais belas da cidade, contamos com suítes de alto padrão e atendimento personalizado para tornar sua estadia inesquecível. Por muitos anos cultivamos diversas histórias e bons momentos que refletem nossa preocupação com bem estar e conforto de nossos clientes. Venha fazer parte da nossa história!"
+                   FontSize="17"
+                   TextColor="#D1D5DB" 
+                    LineBreakMode="WordWrap"
+                   HorizontalTextAlignment="Center" />
+
+                    <Button Text="Voltar"
+                    Clicked="OnVoltarClicked"
+                    BackgroundColor="#D4AF37"
+                        TextColor="#4169e1"
+                     />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
